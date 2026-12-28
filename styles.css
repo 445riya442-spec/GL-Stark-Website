@@ -57,4 +57,10 @@ dialog{border:1px solid var(--line);border-radius:20px;width:min(480px,calc(100%
 @media(max-width:720px){.shell{width:calc(100% - 36px)}.header-inner{height:68px}.brand img{width:36px;height:36px}.brand strong{font-size:18px}.menu-toggle{display:block;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 12px;font-weight:650}.menu-toggle span{margin-left:6px}nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--paper);padding:14px 18px 20px;border-bottom:1px solid var(--line);align-items:stretch;gap:0;box-shadow:var(--shadow)}nav.open{display:flex;flex-direction:column}nav a{padding:10px 12px}.nav-cta{margin-top:5px}.hero{grid-template-columns:1fr;padding-top:34px;padding-bottom:36px;gap:24px}.hero-copy{padding:0}h1{font-size:clamp(48px,11vw,74px);margin:18px 0 14px}.hero-note{margin-top:23px}.art-panel{aspect-ratio:1.35;border-radius:19px}.section{padding:48px 0;scroll-margin-top:68px}.section-head{display:block}.section-head>p{margin-top:10px}.about-layout,.contact-layout,.portfolio-grid,.price-grid{grid-template-columns:1fr;gap:20px}.service-grid{gap:10px}.service-card{padding:15px}.service-card h3{font-size:18px}.card-top{margin-bottom:13px}.service-card p{font-size:13px}.service-card a{font-size:13px}.project-art{height:180px}.footer-inner{flex-wrap:wrap}}
 @media(max-width:390px){.service-grid{grid-template-columns:1fr}.hero-actions .button{padding:10px 13px;gap:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:25px;align-items:start}
+.photo-grid a{display:block;overflow:hidden;border-radius:18px;background:#e9ecf4;border:1px solid var(--line)}
+.photo-grid img{display:block;width:100%;height:auto;transition:transform .2s}
+.photo-grid a:hover img{transform:scale(1.025)}
+@media(max-width:720px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media(max-width:420px){.photo-grid{grid-template-columns:1fr}}
 
